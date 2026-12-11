@@ -8,7 +8,7 @@ Yllescas.
 La API, la base de datos y la documentación técnica están en
 [portafolio-backend](https://github.com/Ayllescas34/portafolio-backend).
 
-> **Estado:** publicado en https://d2nzry7t82pbvf.cloudfront.net
+> **Estado:** publicado en https://portafolio.alejandroflores.dev, en Vercel.
 
 ## Stack
 
@@ -66,7 +66,9 @@ Incluyen una revisión de accesibilidad con axe sobre el sitio y el panel, en am
 
 ## Publicación
 
-`deploy/publish.sh` compila el sitio y lo publica en S3 y CloudFront. La guía completa está en la
+Vercel publica el sitio en cada fusión a `main` y crea una vista previa por cada pull request.
+`vercel.json` reenvía `/api` a la API y define las cabeceras de seguridad. `deploy/publish.sh`
+publica en la infraestructura anterior en AWS, que está en retiro. La guía completa está en la
 [documentación de despliegue](https://github.com/Ayllescas34/portafolio-backend/blob/main/docs/despliegue.md).
 
 La política de seguridad de producción bloquea los scripts en línea: el código que debe correr antes
