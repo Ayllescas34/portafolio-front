@@ -43,5 +43,8 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.8.2",
     "typescript-eslint": "^8.46.4"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
