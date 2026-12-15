@@ -80,3 +80,4 @@ de Angular va en `public/boot.js`.
 - Cada cambio se trabaja en una rama `feat/...` o `fix/...` y entra por pull request.
 - La integración continua ejecuta lint, pruebas unitarias, compilación y pruebas E2E en cada push a
   `main` y en cada pull request.
+
